@@ -1,0 +1,13 @@
+ion-item {
+  margin-bottom: 6px;
+}
+
+h2 {
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+p {
+  color: #555;
+  font-size: 0.9rem;
+}

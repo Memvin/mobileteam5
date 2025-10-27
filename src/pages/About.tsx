@@ -1,7 +1,7 @@
-import { IonContent, IonHeader, IonPage, IonTitle, IonToolbar } from '@ionic/react';
-import './Tab3.css';
+import { IonContent, IonHeader, IonPage, IonTitle, IonToolbar } from "@ionic/react";
+import "./About.css"; // ✅ rename the CSS import
 
-const Tab3: React.FC = () => {
+const About: React.FC = () => {
   return (
     <IonPage>
       <IonHeader>
@@ -11,18 +11,16 @@ const Tab3: React.FC = () => {
       </IonHeader>
 
       <IonContent fullscreen className="ion-padding">
-        <h2>About us.</h2>
+        <h2>About us</h2>
+        <p>Team 5 labwork 4 song app.</p>
         <p>
-          Team 5 labwork 4 song app.
+          <strong>Version:</strong> 1.0.0
         </p>
         <p>
-          <strong>Versio:</strong> 1.0.0
+          <strong>Developer:</strong> Team 5
         </p>
         <p>
-          <strong>Kehittäjä:</strong> Team 5
-        </p>
-        <p>
-          <strong>Email that dont work:</strong>{' '}
+          <strong>Email (not working):</strong>{" "}
           <a href="mailto:support@example.com">support@example.com</a>
         </p>
       </IonContent>
@@ -30,4 +28,4 @@ const Tab3: React.FC = () => {
   );
 };
 
-export default Tab3;
+export default About;

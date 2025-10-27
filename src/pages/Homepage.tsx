@@ -1,7 +1,18 @@
-import { IonContent, IonHeader, IonPage, IonTitle, IonToolbar, IonCard, IonCardHeader, IonCardTitle, IonCardContent, IonButton } from '@ionic/react';
-import './Tab1.css';
+import {
+  IonContent,
+  IonHeader,
+  IonPage,
+  IonTitle,
+  IonToolbar,
+  IonCard,
+  IonCardHeader,
+  IonCardTitle,
+  IonCardContent,
+  IonButton
+} from "@ionic/react";
+import "./Homepage.css"; // ✅ updated file name
 
-const Tab1: React.FC = () => {
+const Homepage: React.FC = () => {
   return (
     <IonPage>
       <IonHeader>
@@ -11,19 +22,17 @@ const Tab1: React.FC = () => {
       </IonHeader>
 
       <IonContent fullscreen className="ion-padding">
-        <h2>This is app about songs?</h2>
-        <p>
-          Find songs easilly with this app.
-        </p>
+        <h2>Welcome to the Song App 🎵</h2>
+        <p>Find, create, and browse your favourite songs easily.</p>
 
         <IonCard>
           <IonCardHeader>
-            <IonCardTitle>find song lists</IonCardTitle>
+            <IonCardTitle>Song Lists</IonCardTitle>
           </IonCardHeader>
           <IonCardContent>
-            create and find song lists
-            <IonButton expand="block" color="primary" routerLink="/tab2">
-              show songs
+            Create and explore curated song lists.
+            <IonButton expand="block" color="primary" routerLink="/tabs/songs">
+              Show Songs
             </IonButton>
           </IonCardContent>
         </IonCard>
@@ -32,4 +41,4 @@ const Tab1: React.FC = () => {
   );
 };
 
-export default Tab1;
+export default Homepage;
